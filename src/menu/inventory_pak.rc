@@ -1,0 +1,4 @@
+// inventory.pak is far too large to compile as a C array (the compiler runs out
+// of heap), so it is linked as a plain RCDATA resource. src/menu/inventory_pak.cpp
+// resolves ID 101 back into an nl::assets::Blob at startup.
+101 RCDATA "../../assets/images/inventory.pak"
